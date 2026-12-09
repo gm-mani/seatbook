@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seatbook
+    username: ${POSTGRES_USER:seatbook}
+    password: ${POSTGRES_PASSWORD:seatbook}
+management:
+  endpoint:
+    health:
+      show-details: always

@@ -1,15 +1,10 @@
 spring:
   application:
     name: seatbook
-  datasource:
-    url: jdbc:postgresql://localhost:5432/seatbook
-    username: seatbook
-    password: seatbook
+  profiles:
+    default: dev
 
 management:
-  endpoint:
-    health:
-      show-details: always
   endpoints:
     web:
       exposure:

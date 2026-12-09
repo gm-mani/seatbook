@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seatbook_test
+    username: ${POSTGRES_USER:seatbook}
+    password: ${POSTGRES_PASSWORD:seatbook}
