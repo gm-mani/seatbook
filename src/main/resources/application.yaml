@@ -1,4 +1,14 @@
 spring:
   application:
     name: seatbook
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seatbook
+    username: seatbook
+    password: seatbook
+    driver-class-name: org.postgresql.Driver
 
+actuator:
+    endpoints:
+      web:
+        exposure:
+          include: "*"
