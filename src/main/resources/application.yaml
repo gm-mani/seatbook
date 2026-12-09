@@ -5,10 +5,12 @@ spring:
     url: jdbc:postgresql://localhost:5432/seatbook
     username: seatbook
     password: seatbook
-    driver-class-name: org.postgresql.Driver
 
-actuator:
-    endpoints:
-      web:
-        exposure:
-          include: "*"
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: health
